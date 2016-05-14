@@ -1,0 +1,1 @@
+This page shows more details about the financial transactions on the website.
