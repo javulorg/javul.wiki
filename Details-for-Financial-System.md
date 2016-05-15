@@ -1,10 +1,11 @@
 This page shows more details about the financial transactions on the website.
 
-Issues include:
-* Types of Transactions
-* Ways to organize them (DB tables)
-* Logging all transactions
-* Making relevant information accessible (e.g. total amounts donated or received)
+Aspects of the financial system:
+* Logging
+* Performing actual transactions
+* Maintaining records (total send/received, current balance etc)
+
+The system should make it easy to display reports with the most simple queries (to reduce DB load)
 
 Notes:
 * Any funds donated will be from either a Javul user account or anonymous (so account creation on Javul is not needed for donating). Funds rewarded will be to Javul users only.
