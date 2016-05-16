@@ -26,6 +26,6 @@ Numbers are also added to Global Site Statistics as appropriate. Site activity i
 
 ===7. Globally accessible information===
 
-==8. Integrate FWC==
+===8. Integrate FWC===
 
-==9. Adding wiki features to above items (edits of Units, Objectives, Tasks, Issues)==
+===9. Adding wiki features to above items (edits of Units, Objectives, Tasks, Issues)===
