@@ -1,0 +1,31 @@
+== Initial Tasks ==
+* Create DB tables: Users, Site Activity Logging, Activity Points, Global Site Statistics, Unit, Objective, Task
+* Create HTML/CSS based Skeletal structure for site showing Home page link, options to create U/O/T, Site search bar, and at bottom Global Site Statistics
+
+==1. Functionality for editing and creating Units, Objectives, Tasks==
+* Make Creating/editing Interface for U/O/T
+** A creation/edit or other site activity has activity points that need to be assigned to the user who made them.
+Numbers are also added to Global Site Statistics as appropriate. Site activity is also logged in the Logging table.
+*Test creation/editing of U/O/T (wiki features are not needed at this point).
+**Ensure that the object is created, activity points are assigned, site actions are logged, and in case of creation, Global Statistics are updated.
+*Deletion of the object can be done only by Site admin and Unit Admin. Deletion will also update User activity points, Site log and Global site statistics.
+**For deletion, move the DB items to an 'archive' table so it can be restored by Site Admin if needed.
+
+==2. Task Management System==
+*DB table and Create Task was created before.
+*What actions can be taken on a task item, depends on its current state which is discussed in the document.
+*Implement the task view according to each state, one by one starting from the first state 'Editable'.
+
+==3. Issue Reporting and Tracking==
+
+==4. Paypal and/or Stripe integration with the website==
+
+==5. Item Categories (create, edit)==
+
+==6. Activity Tracking / Statistics==
+
+==7. Globally accessible information==
+
+==8. Integrate FWC==
+
+==9. Adding wiki features to above items (edits of Units, Objectives, Tasks, Issues)==
