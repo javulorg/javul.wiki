@@ -1,3 +1,5 @@
+**(under construction)**
+
 This page shows more details about the financial transactions on the website.
 
 Aspects of the financial system:
@@ -12,4 +14,3 @@ Notes:
 * A few DB tables will be used for the financial system
 ** Financial transaction logging table which will record all transactions. Fields are:
 Date/Time | Amount (US$) | Action (incoming/outgoing) | Initiator Type (Javul user, anonymous, Javul) |  Initiator's User ID (if applicable) | Target Type (Unit, Objective or User) | Action
-
