@@ -17,6 +17,10 @@
 *Implement the task view according to each state, one by one starting from the first state 'Editable'.
 
 ===3. Issue Reporting and Tracking===
+Issues belong to the Unit in which they were created.
+* Create DB table for Issues
+* A link "Add an Issue" should exist for each existing Unit.
+* Test creation and edit of an issue. Deletion of Issue is possible by Unit admin or Site admin. The deleted issue is sent to an archive table (it has the same fields as the Issue table but different name like 'issues_archive')
 
 ===4. Paypal and/or Stripe integration with the website===
 
