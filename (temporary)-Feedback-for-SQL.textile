@@ -33,9 +33,11 @@ User profile can show:
 	User 1,  100, 50
 	User 2,  50,  10
 
------
-	
-archive tables ..? (to store deleted items). Can be duplicate of 'main' tables, but just '_archived' in the table name.
+
+You can see if any updates are needed for the Activity table data, to make the above possible (excluding items marked as Optional). Its ok to duplicate data if that means we will have faster DB queries for display purposes.
+
+
+Archive tables ..? (to store deleted items). Can be duplicate of 'main' tables, but just '_archived' in the table name.
 
 
 objective_importance_level ...
