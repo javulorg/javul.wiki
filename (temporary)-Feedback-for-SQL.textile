@@ -41,13 +41,18 @@ You can see if any updates are needed for the Activity table data, to make the a
 
 Archive tables ..? (to store deleted items). Can be duplicate of 'main' tables, but just '_archived' in the table name.
 
+**Anant: we will use laravel soft delete feature for this. No need to have separate tables.**
 
 objective_importance_level ...
 (I couldnt understand why user_id is there in the new objectives_importance table..?)
  can be merged to main objectives table, and that table can be deleted?
    importance_level int(10)    (initial value=1)
 
+**Anant: we need to track "+1" of each user so to track that its taken as separate table. How do you thinking to track them by user if we take it in to main objectives table? I assume you are asking to update field to +1 everytime user upvote. Let me know if I misunderstood.**  
+
 Similar for issues_importance table, can be merged I think.
+
+**Anant: This is also same for above. We can still make single table merge objectives and issue importance_level tables by flag field e.g. objective, issue**
 
 tasks Table:
 user completing the task will get activity points in all cases (even if $ reward is present)
