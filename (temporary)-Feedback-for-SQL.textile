@@ -33,7 +33,7 @@ User profile can show:
 	User 1,  100, 50
 	User 2,  50,  10
 
------------------------------------	
+-----
 	
 archive tables ..? (to store deleted items). Can be duplicate of 'main' tables, but just '_archived' in the table name.
 
