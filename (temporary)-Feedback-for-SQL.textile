@@ -28,6 +28,7 @@ User profile can show:
 
         **Anant: how do you counting last 6 months 100 points and lifetime 10 point? I am assuming lifetime points as sum of all points for that user since he started to the time it calculated.**
 
+
 [Optional because its not in document]
  On Unit home pages:
     Most Active users last 6 months, lifetime
