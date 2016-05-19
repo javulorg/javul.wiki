@@ -26,6 +26,7 @@ User profile can show:
 	User 1   100 points (last 6 months)        10 points (lifetime)
 	User 2    80 points                   5
 
+        **Anant: how do you counting last 6 months 100 points and lifetime 10 point? I am assuming lifetime points as sum of all points for that user since he started to the time it calculated.**
 
 [Optional because its not in document]
  On Unit home pages:
