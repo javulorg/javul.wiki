@@ -28,7 +28,7 @@ User profile can show:
 
 **Anant: how do you counting last 6 months 100 points and lifetime 10 point? I am assuming lifetime points as sum of all points for that user since he started to the time it calculated.**
 
- ***Ed: We can remove the 6-months requirement and just do the lifetime points (you are right, its the total points since account creation). I might think about the 6-months feature again in the future and if people are using the site at the time, I'll ask them what they want. For reference, I searched "database auto expiring records" and there was a discussion here: http://stackoverflow.com/questions/26046816/is-there-a-way-to-set-an-expiry-time-after-wich-a-data-entry-is-automatically
+***Ed: We can remove the 6-months requirement and just do the lifetime points (you are right, its the total points since account creation). I might think about the 6-months feature again in the future and if people are using the site at the time, I'll ask them what they want. For reference, I searched "database auto expiring records" and there was a discussion here: http://stackoverflow.com/questions/26046816/is-there-a-way-to-set-an-expiry-time-after-wich-a-data-entry-is-automatically
 
 [Optional because its not in document]
  On Unit home pages:
