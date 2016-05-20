@@ -5,10 +5,10 @@ Users table: Need 'geographic location' entry (city, state, country)
 
 Activity points. 
 Info from doc:
----------
+
 We also want to keep statistics of all these things, e.g. Users with most activity points (lifetime and last 6 months)
 Activity points should be tracked with the unit, for which they apply. For example a user can have 20 activity points in Unit 1, 50 points in Unit 2 and so on. On their user profile, the points are listed with the Unit for which they apply. A total of all activity points is also shown on their user profile.
-----------
+
 User profile can show:
 
 	 Total activity points (last 6 months, lifetime)
