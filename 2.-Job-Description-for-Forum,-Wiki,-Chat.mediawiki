@@ -1,5 +1,7 @@
 (in progress)
 
+See main [https://docs.google.com/document/d/1ehebPoKjbip1DiGWmIuDSKKlZD4bYaRaUgEVEzE1_qc/edit# job description.]
+
 Requirements:
 * Based on Laravel x.x
 
