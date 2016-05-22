@@ -8,6 +8,7 @@ Requirements:
 # Customization site menu can be changed by editing the page "Site_Menu". Menu allows a user to change the order of links, names of the text for the link, the actual link, add a new link, delete a link, Formatting options: Add bold/italics emphasis, allow nested link items, allow Horizontal separators. These are all possible if the menu is treated like a menu page.
 #* Database for wiki and forum will be the same for all Units. You can use Unit ID to differentiate.
 # Each Forum must have customization forum sections, with two default sections that cannot be changed: Objectives and Tasks. Order of forum sections can be changed.
+* Login should be the same as the existing site login.
 
 ====Integration and Testing====
 * Download the existing code from the Javul Github. 
