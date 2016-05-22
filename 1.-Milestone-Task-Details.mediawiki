@@ -3,7 +3,7 @@
 * Create HTML/CSS based Skeletal structure for site showing Home page link, options to create U/O/T, Site search bar, and at bottom Global Site Statistics
 
 ===General Guidelines===
-* Duplication of data is encouraged if it can help with faster DB queries.
+* Duplication of data or DB columns is encouraged if it can help with faster DB queries.
 * Item ID's should be in the URL e.g. Unit and Objective pages: javul.org/unitID=21 & ObjectiveID=52, User profile: javul.org/userprofile/userID=51
 * Make Code as modular and resuable as possible (so its easy to customize, change and add features)
 
