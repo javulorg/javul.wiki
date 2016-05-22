@@ -2,6 +2,11 @@
 * Create DB tables: Users, Site Activity Logging, Activity Points, Global Site Statistics, Unit, Objective, Task
 * Create HTML/CSS based Skeletal structure for site showing Home page link, options to create U/O/T, Site search bar, and at bottom Global Site Statistics
 
+===General Guidelines===
+* Duplication of data is encouraged if it can help with faster DB queries.
+* Item ID's should be in the URL e.g. Unit and Objective pages: javul.org/unitID=21 & ObjectiveID=52, User profile: javul.org/userprofile/userID=51
+* Make Code as modular and resuable as possible (so its easy to customize, change and add features)
+
 ===1. Functionality for editing and creating Units, Objectives, Tasks===
 * Make Creating/editing Interface for U/O/T
 ** A creation/edit or other site activity has activity points that need to be assigned to the user who made them
@@ -23,6 +28,13 @@ Issues belong to the Unit in which they were created.
 * Test creation and edit of an issue. Deletion of Issue is possible by Unit admin or Site admin. The deleted issue is sent to an archive table (it has the same fields as the Issue table but different name like 'issues_archive')
 
 ===4. Paypal and/or Stripe integration with the website===
+Aspects of the financial system:
+* Logging
+* Performing actual transactions
+* Maintaining records (total send/received, current balance etc)
+
+The system should make it easy to display reports with the most simple queries (to reduce DB load). 
+
 There are 4 different types of donations:
 * VD1: Donate to Unit ( it will record into unit_fund with unit_id to donate or awarded and objective_id is null where fund_type is units). This button exists on every page of the unit (home page, Objectives, Tasks)
 * VD2: Donate to Objective ( it will record into unit_fund with objective_id to donate or awarded and unit_id is null where fund_type is objectives). This button exists on an Objectives page.
