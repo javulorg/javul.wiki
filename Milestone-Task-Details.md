@@ -5,7 +5,14 @@
 ###1. Functionality for editing and creating Units, Objectives, Tasks
 * Make Creating/editing Interface for U/O/T
 
- ..* A creation/edit or other site activity has activity points that need to be assigned to the user who made them
+ ..** A creation/edit or other site activity has activity points that need to be assigned to the user who made them
+
+..** sd
+
+. *
+
+
+
 
 ..* Numbers are also added to Global Site Statistics as appropriate. Site activity is also logged in the Logging table.
 
