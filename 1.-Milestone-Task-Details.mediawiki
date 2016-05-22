@@ -31,6 +31,8 @@ There are 4 different types of donations:
 
 All donations are logged. All funds are deposited into the Javul Stripe account. In the database, the funds are recorded for whoever they belong to. Donations can be given by a site user, or by an external site visitor (no registration is needed). The person donating can choose to be anonymous for any donation. Calculations are performed according to the amount donated and numbers are adjusted.
 
+When a user receives a donation, the actual transaction is performed in Stripe by sending money from the internal Javul stripe to that user's Stripe/Paypal account (therefore a User must have a Stripe or Paypal account to receive a donation).
+
 Test by giving small donations of various types (donation by external user, site user) into different sinks (Unit, objective, User, General purpose). Verify the donation is logged, amounts are adjusted, anonymous/non-anonymous is treated as expected.
 
 ===5. Item Categories (create, edit)===
