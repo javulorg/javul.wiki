@@ -1,3 +1,5 @@
+Link for Main [https://docs.google.com/document/d/1ehebPoKjbip1DiGWmIuDSKKlZD4bYaRaUgEVEzE1_qc/edit# job description.]
+
 ===Initial Tasks ===
 * Create DB tables: Users, Site Activity Logging, Activity Points, Global Site Statistics, Unit, Objective, Task
 * Create HTML/CSS based Skeletal structure for site showing Home page link, options to create U/O/T, Site search bar, and at bottom Global Site Statistics
