@@ -11,10 +11,12 @@ Requirements:
 #* Database for wiki and forum will be the same for all Units. You can use Unit ID to differentiate.
 # Each Forum must have customization forum sections, with two default sections that cannot be changed: Objectives and Tasks. Order of forum sections can be changed.
 # Login for FWC should be the same as the existing site login. This means if a user is logged in to the site, they can use any unit's FWC.
+#Create wiki functionality for 'Unit' edits. Functionality should be modular so it can be used for other kinds of database entries also.
 
 ====Integration and Testing====
 * Download the existing code from the Javul Github. 
 * Integrate your FWC code into the existing code. 
 * Test above functionality by creating a new Unit and verifying that FWC is created for that Unit and functions as expected.
 * Edit Side menu of the Unit in the wiki to confirm that Menu can be customized for a Unit.
+* Test wiki functionality for a Unit.
 * Upload modified code into Javul's Github and provide any necessary documentation of the changes that were made, if any setup is required (databases, scripts etc)
