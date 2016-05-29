@@ -11,6 +11,9 @@ Requirements:
 #* Database for wiki and forum will be the same for all Units. You can use Unit ID to differentiate.
 # Each Forum must have customization forum sections, with two default sections that cannot be changed: Objectives and Tasks. Order of forum sections can be changed.
 # Login for FWC should be the same as the existing site login. This means if a user is logged in to the site, they can use any unit's FWC.
+#A user has access to their own wiki, the URL of which can be something like www.site.com/user/john/wiki
+#*A user can customize their wiki's site menu in the same way as described above.
+#*When a user creates a page on their wiki, the default privacy setting of that page is "public". They can also choose "private". If the page is private, the contents of the page are only visible to the public. The creation or edit of a private page will not cause activity to be recorded in the site's activity logs. Not even the site admin can see a private page of another user. The name of the page will also not be visible to the public.
 #Create wiki functionality for 'Unit' edits. Functionality should be modular so it can be used for other kinds of database entries also.
 
 ====Integration and Testing====
