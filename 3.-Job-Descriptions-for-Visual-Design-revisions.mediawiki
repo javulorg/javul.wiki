@@ -4,6 +4,8 @@ These are external job descriptions for revising the visual design of the site. 
 #*Create visual designs for the site's main pages.
 #*Reduce white or empty space
 #*Designs for Mobile view should also be created (phone and tablet)
+#*You will be provided the link for the existing website and also the original wireframes.
+#*Designs will be judged on tastefulness, making efficient use of the screen, quality, paying attention to details and not over-doing any visual aspects. The best design will be chosen and improvements may be suggested before final delivery is requested.
 # Create HTML/CSS templates from the Visual designs and update website files in Github. This job will be posted as a non-content.
 #*Convert provided Visual design files (Photoshop) into HTML/CSS files.
 #*Download existing site files from Github and integrate your work into the existing site's files. Modify all files that are shown to the user.
