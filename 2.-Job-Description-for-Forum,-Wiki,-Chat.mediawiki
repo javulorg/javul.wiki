@@ -3,9 +3,7 @@
 See main [https://docs.google.com/document/d/1ehebPoKjbip1DiGWmIuDSKKlZD4bYaRaUgEVEzE1_qc/edit# job description.]
 
 ====Summary====
-In the existing Javul website, anyone can create a 'Unit'. A Unit is a way to help people organize for a focus area. For example women's rights in Afghanistan can be a focus area. A Unit helps people define objectives and tasks related to that area. A Unit is provided certain tools to help in successful completion of tasks and objectives. These tools include a wiki, forum and chat. Each unit has its own collection of tools.
-
-So when a Unit is created, these tools are automatically created for it.
+In the existing Javul website, anyone can create a 'Unit'. A Unit is a way to help people organize for a focus area. For example women's rights in Afghanistan can be a focus area. A Unit helps people define objectives and tasks related to that area. A Unit is provided certain tools to help in successful completion of tasks and objectives. These tools include a wiki, forum and chat. Each unit has its own collection of tools which are automatically created when the Unit is created.
 
 Your task is to implement the forum, wiki and chat functionality of a Unit and integrate it into the main website.
 
@@ -13,7 +11,7 @@ Requirements:
 * Based on Laravel x.x
 
 ====Functionality Requirements====
-# When I click "Create Unit", a Unit is created. We can see a link to its own wiki, forum, and chat. Each unit has its own FWC. That means we can search within a Unit's forum and it will not search another Unit's forum. Similarly all other features of a FWC are isolated from other Unit's FWC features.
+# When we click on "Create Unit", a Unit is created. We can see a link to its own wiki, forum, and chat. Each unit has its own FWC. That means we can search within a Unit's forum and it will not search another Unit's forum. Similarly all other features of a FWC are isolated from other Unit's FWC features.
 # Customization site menu can be changed by editing the page "Site_Menu". Menu allows a user to change the order of links, names of the text for the link, the actual link, add a new link, delete a link, Formatting options: Add bold/italics emphasis, allow nested link items, allow Horizontal separators. These are all possible if the menu is treated like a menu page.
 #* Database for wiki and forum will be the same for all Units. You can use Unit ID to differentiate.
 # Each Forum must have customization forum sections, with two default sections that cannot be changed: Objectives and Tasks. Order of forum sections can be changed.
