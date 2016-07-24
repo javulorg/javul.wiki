@@ -2,6 +2,13 @@
 
 See main [https://docs.google.com/document/d/1ehebPoKjbip1DiGWmIuDSKKlZD4bYaRaUgEVEzE1_qc/edit# job description.]
 
+====Summary====
+In the existing Javul website, anyone can create a 'Unit'. A Unit is a way to help people organize for a focus area. For example women's rights in Afghanistan can be a focus area. A Unit helps people define objectives and tasks related to that area. A Unit is provided certain tools to help in successful completion of tasks and objectives. These tools include a wiki, forum and chat. Each unit has its own collection of tools.
+
+So when a Unit is created, these tools are automatically created for it.
+
+Your task is to implement the forum, wiki and chat functionality of a Unit and integrate it into the main website.
+
 Requirements:
 * Based on Laravel x.x
 
