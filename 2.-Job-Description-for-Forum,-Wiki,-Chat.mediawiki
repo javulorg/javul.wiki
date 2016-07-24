@@ -21,6 +21,13 @@ Requirements:
 #*When a user creates a page on their wiki, the default privacy setting of that page is "public". They can also choose "private". If the page is private, the contents of the page are only visible to the public. The creation or edit of a private page will not cause activity to be recorded in the site's activity logs. Not even the site admin can see a private page of another user. The name of the page will also not be visible to the public.
 #Create wiki functionality for 'Unit' edits. Functionality should be modular so it can be used for other kinds of database entries also.
 
+====Details of Features====
+=====Forum=====
+
+=====Chat=====
+
+=====Wiki=====
+
 ====Integration and Testing====
 * Download the existing code from the Javul Github. 
 * Integrate your FWC code into the existing code. 
