@@ -11,8 +11,7 @@ Requirements:
 * Based on Laravel x.x
 
 ====Functionality Requirements====
-# When we click on "Create Unit", a Unit is created. We can see a link to its own wiki, forum, and chat. Each unit has its own FWC. That means we can search within a Unit's forum and it will not search another Unit's forum. Similarly all other features of a FWC are isolated from other Unit's FWC features.
-# Each Unit's home page contains a section called "Other Links". This collection of links is a page called "Other Links" in the Unit's wiki and can be changed by editing the page. The page allows a user to change the order of links, names of the text for the link, the actual link, add a new link, delete a link, Formatting options: Add bold/italics emphasis, allow nested link items, allow Horizontal separators. These are all possible if the menu is treated like a wiki page.
+# When we click on "Create Unit", a Unit is created. We can see a link to its own Forum, Wiki and Chat. Each unit has its own FWC. That means we can search within a Unit's forum and it will not search another Unit's forum. Similarly all other features of a FWC are isolated from other Unit's FWC features.
 #* Database for wiki and forum/chat will be the same for all Units. You can use Unit ID to differentiate.
 # Each Forum must have customization forum sections, with two default sections that cannot be changed: Objectives and Tasks. Order of forum sections can be changed.
 # Login for FWC should be the same as the existing site login. This means if a user is logged in to the site, they can use any unit's FWC.
@@ -20,6 +19,8 @@ Requirements:
 #*A user can customize their wiki's site menu in the same way as described above.
 #*When a user creates a page on their wiki, the default privacy setting of that page is "public". They can also choose "private". If the page is private, the contents of the page are only visible to the public. The creation or edit of a private page will not cause activity to be recorded in the site's activity logs. Not even the site admin can see a private page of another user. The name of the page will also not be visible to the public.
 #All pages related to FWC should follow the existing theme of the Unit's website. The basic site template should be preserved so its easy for the user to navigate on the website.
+# Each Unit's home page contains a section called "Other Links". This collection of links is a page called "Other Links" in the Unit's wiki and can be changed by editing the page. The page allows a user to change the order of links, names of the text for the link, the actual link, add a new link, delete a link, Formatting options: Add bold/italics emphasis, allow nested link items, allow Horizontal separators. These are all possible if the menu is treated like a wiki page.
+#For rendering/formatting rules, use the rules of Mediawiki (its a widely used wiki software): https://www.mediawiki.org/wiki/Help:Formatting
 #Create wiki functionality for Unit/Objective/Task/Issue edits. Wiki functionality should be modular so it can be used for other kinds of database entries also.
 
 ====Details of Features====
