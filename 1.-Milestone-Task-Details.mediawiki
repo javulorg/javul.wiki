@@ -45,6 +45,68 @@ When a user receives a donation, the actual transaction is performed in Stripe b
 Test by giving small donations of various types (donation by external user, site user) into different sinks (Unit, objective, User, General purpose). Verify the donation is logged, amounts are adjusted, anonymous/non-anonymous is treated as expected.
 
 ===5. Item Categories (create, edit)===
+These 3 items need to be editable:
+* Unit Category, for example Health and well-being -> Hip Surgery. This is the type of Unit.
+* Task Skills (called job skills on doc). Can be displayed on user profile or for Tasks. For example if we are looking for a person with the skill of 'Screen replacement'. Or we can create a task with that same skill.
+* Areas of Interest: These are different from task skills such as 'Geography'
+Location Database already exists so its ok.
+
+Users need to add/delete from the items. An example of the tree structure selection can be seen on Ebay. Screenshot:
+https://postimg.org/image/q8vslcs1v/ 
+To see the actual interface:
+http://www.ebay.com/   Click on Sell at top of page, then 'Browse Categories'.
+This page refers to this feature on Ebay and suggests how to implement: https://remysharp.com/2007/01/20/auto-populating-select-boxes-using-jquery-ajax
+
+The reason why we want to have selection feature like this is that it makes it easy to organize items and allow people to create specializations for both Task Skills, Unit categories and Areas of Interest which are easy to browse and find.
+The above Ebay example is just the interface shown when people want to select a Task skill for a task. Item editing interface will be a little different.
+
+Suggestion is to implement 'Task Skills Category' first and others should be similar.
+
+====Task Skills Category====
+Categories can be several levels deep for example:
+ Technology -> Smartphones -> Repair -> Screen Replacement
+ Construction -> Homes -> Painting
+ Education -> Secondary level -> Physics
+
+Suggested DB structure for all items:
+* Category ID (unique), for example 96
+* Text (used to display the category on the website). For example 'Screen replacement'
+* Parent Category: For example 43 (its the cat id of 'Repair')
+* Status: Pending or approved.
+
+For root items, the parent_id can be anything like NULL or 0.
+Three options can be shown: Edit/Add/Remove
+
+Edit can allow a person to change the name of the category and change its parent.
+
+Removal means removing the category row. It can only be removed if it is not a parent to any category, so only top level categories can be deleted.
+
+Add allows adding a new item.
+
+All adds/edits/deletes are 'Pending' at first. All 'Pending' items can be shown on a new page. Each item is displayed and it has a 'Approve' button on it, which must be done by a user who is different from the one who created the pending item. This is so that one cannot approve their own edit. The Site Admin is required to approve the item (doc says two users are required but that can be ignored).
+
+After Approve is clicked, the item status is updated to approved.
+
+Anywhere else on the website (tasks, objectives, etc), only items with 'approved' status are shown.
+
+So the steps suggested are:
+* Create DB structures and an example database. This will be the 'Task_skills' table. It will have 3 Root items which have parent IDs as 0: Technology, Construction and Education. Create their child categories according to the examples below:
+ Technology -> Smartphones -> Repair -> Screen Replacement
+ Construction -> Homes -> Painting
+ Education -> Secondary level -> Physics
+* Create interface for Add item. Show the user all Root category items first. For example Technology, Construction and Education is shown. Then they click on that root item for example Technology, then show them all categories which are their child categories so 'Repair' is shown. Now they click on 'Repair' and 'Smartphones' is shown. Have a button called 'Add a new category'. When its clicked, they are shown empty field for new Category name. Parent is already selected in the interface. Now they can add 'screen repair' or in our case a new child-category called 'Battery replacement'. User clicks 'Add'. The item will now be in Pending state. 
+* All categories with ID Pending are shown on the 'Unit Categories (pending)' page. There is a sub-section for 'New Items', 'Edited Items' and 'Removal Requested'. For new or removal items, the new/removal item is highlighted with 'bold' text. For Edited items, the previous version of the category and new version is shown. There is an Approve button next to each Pending item. When the Site Admin clicks it, the status of the 'Battery replacement' Job skills category is now Approved. Now users can see it, when they create a new task for any unit.
+* Edit category item: Similar to add. User can select any existing 'approved' categories and change their name or parent category.
+* Removal: Remove the category.
+
+Site Admin can delete any item with Pending or Approved status. 
+
+All actions are stored in the Global activity log with no Unit association. The log will say something like: 
+User X requested [new | edit of | removal of] Task Skills category 'Battery replacement'. 
+User X approved/rejected new Task Skills category 'Battery Replacement'.
+User X deleted pending Task Skills category 'Battery replacement'
+
+The link of the log will take us to the Pending Categories change.
 
 ===6. Activity Tracking / Statistics===
 
