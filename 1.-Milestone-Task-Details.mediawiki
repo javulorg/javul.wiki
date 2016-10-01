@@ -44,7 +44,7 @@ When a user receives a donation, the actual transaction is performed in Stripe b
 
 Test by giving small donations of various types (donation by external user, site user) into different sinks (Unit, objective, User, General purpose). Verify the donation is logged, amounts are adjusted, anonymous/non-anonymous is treated as expected.
 
-===5. Item Categories (create, edit)===
+===5. Item Categories (add, edit, delete)===
 These 3 items need to be editable:
 * Unit Category, for example Health and well-being -> Hip Surgery. This is the type of Unit.
 * Task Skills (called job skills on doc). Can be displayed on user profile or for Tasks. For example if we are looking for a person with the skill of 'Screen replacement'. Or we can create a task with that same skill.
