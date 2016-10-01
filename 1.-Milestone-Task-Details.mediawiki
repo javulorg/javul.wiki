@@ -60,7 +60,7 @@ This page refers to this feature on Ebay and suggests how to implement: https://
 The reason why we want to have selection feature like this is that it makes it easy to organize items and allow people to create specializations for both Task Skills, Unit categories and Areas of Interest which are easy to browse and find.
 The above Ebay example is just the interface shown when people want to select a Task skill for a task. Item editing interface will be a little different.
 
-Suggestion is to implement 'Task Skills Category' first and others should be similar.
+Suggestion is to implement 'Task Skills Category' first and others should be similar. In total there can be 3 DB tables, one for each item type.
 
 ====Task Skills Category====
 Categories can be several levels deep for example:
