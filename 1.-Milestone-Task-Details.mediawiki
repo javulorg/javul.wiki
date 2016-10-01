@@ -47,11 +47,11 @@ Test by giving small donations of various types (donation by external user, site
 ===5. Item Categories (add, edit, delete)===
 These 3 items need to be editable:
 * Unit Category, for example Health and well-being -> Hip Surgery. This is the type of Unit.
-* Task Skills (called job skills on doc). Can be displayed on user profile or for Tasks. A user can edit their own 'Tasks Skills' shown on their profile page. Or we can create a task with that same skill. Both items are from the same table. 
-* Areas of Interest: These are different from task skills such as 'Geography'. These are also shown on a user's profile and a user can edit that section on their profile to add/remove Areas of Interest which are shown on their profile.
+* Task Skills (called job skills on doc). Can be displayed on user profile or for Tasks. A user can edit their own 'Tasks Skills' shown on their profile page. Or we can create a task with that same skill. Both items are from the same table and are meant for those interested in completed tasks or getting tasks done. 
+* Areas of Interest: These are different from task skills such as 'Geography'. They are used by anyone on the website whether they want to be involved in tasks or not. They may be interested in solving problems or discussing about the issue. These are also shown on a user's profile and a user can edit that section on their profile to add/remove Areas of Interest which are shown on their profile. 
 Location Database already exists so its ok.
 
-For example a user wants to add Geography to their Areas of interest and its not available, then they need an editing interface to update the database so the new item is available for all users in case they want to add it somewhere.
+For example a user wants to add Geography to their Areas of interest and its not available, then they need an editing interface to update the database so the new item is available for all users in case they want to add it to their profile. The reason why we want to have selection feature like this is that it makes it easy to organize items and allow people to create specializations for both Task Skills, Unit categories and Areas of Interest which are easy to browse and find.
 
 So Users need to add/delete from the items. An example of the tree structure selection can be seen on Ebay. Screenshot:
 https://postimg.org/image/q8vslcs1v/ 
@@ -59,7 +59,6 @@ To see the actual interface:
 http://www.ebay.com/   Click on Sell at top of page, then 'Browse Categories'.
 This page refers to this feature on Ebay and suggests how to implement: https://remysharp.com/2007/01/20/auto-populating-select-boxes-using-jquery-ajax
 
-The reason why we want to have selection feature like this is that it makes it easy to organize items and allow people to create specializations for both Task Skills, Unit categories and Areas of Interest which are easy to browse and find.
 The above Ebay example is just the interface shown when people want to select a Task skill for a task. Item editing interface will be a little different.
 
 Suggestion is to implement 'Task Skills Category' first and others should be similar. In total there can be 3 DB tables, one for each item type.
@@ -91,12 +90,13 @@ After Approve is clicked, the item status is updated to approved.
 
 Anywhere else on the website (tasks, objectives, etc), only items with 'approved' status are shown.
 
+====Suggested Steps====
 So the steps suggested are:
 * Create DB structures and an example database. This will be the 'Task_skills' table. It will have 3 Root items which have parent IDs as 0: Technology, Construction and Education. Create their child categories according to the examples below:
  Technology -> Smartphones -> Repair -> Screen Replacement
  Construction -> Homes -> Painting
  Education -> Secondary level -> Physics
-* Create interface for Add item. Show the user all Root category items first. For example Technology, Construction and Education is shown. Then they click on that root item for example Technology, then show them all categories which are their child categories so 'Repair' is shown. Now they click on 'Repair' and 'Smartphones' is shown. Have a button called 'Add a new category'. When its clicked, they are shown empty field for new Category name. Parent is already selected in the interface. Now they can add 'screen repair' or in our case a new child-category called 'Battery replacement'. User clicks 'Add'. The item will now be in Pending state. 
+* Create interface for Add item. Show the user all Root category items first. For example Technology, Construction and Education is shown. Then they click on that root item for example Technology, then show them all categories which are their child categories so 'Repair' is shown. Now they click on 'Repair' and 'Smartphones' is shown. Have a button called 'Add a new category'. The page shows an empty field for new Category name. Parent is already selected in the interface. 'Screen repair' or in our case a new child-category called 'Battery replacement' is typed into the empty field. User clicks 'Add new add Category'. The item will now be in Pending state. 
 * All categories with ID Pending are shown on the 'Unit Categories (pending)' page. There is a sub-section for 'New Items', 'Edited Items' and 'Removal Requested'. For new or removal items, the new/removal item is highlighted with 'bold' text. For Edited items, the previous version of the category and new version is shown. There is an Approve button next to each Pending item. When the Site Admin clicks it, the status of the 'Battery replacement' Job skills category is now Approved. Now users can see it, when they create a new task for any unit.
 * Edit category item: Similar to add. User can select any existing 'approved' categories and change their name or parent category.
 * Removal: Remove the category.
