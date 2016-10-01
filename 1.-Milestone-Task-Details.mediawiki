@@ -102,11 +102,11 @@ So the steps suggested are:
 Site Admin can delete any item with Pending or Approved status. 
 
 All actions are stored in the Global activity log with no Unit association. The log will say something like: 
-User X requested [new | edit of | removal of] Task Skills category 'Battery replacement'. 
-User X approved/rejected new Task Skills category 'Battery Replacement'.
-User X deleted pending Task Skills category 'Battery replacement'
+* [User X] requested (new OR edit of OR removal of) [Task Skills category 'Battery replacement'.]
+* [User X] approved/rejected new Task Skills category 'Battery Replacement'.
+* [User X] deleted pending Task Skills category 'Battery replacement'
 
-The link of the log will take us to the Pending Categories change.
+The first link in square brackets takes us to the user X's profile page. The second link will take us to the Pending Categories page. 
 
 ===6. Activity Tracking / Statistics===
 
