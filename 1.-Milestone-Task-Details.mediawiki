@@ -47,11 +47,13 @@ Test by giving small donations of various types (donation by external user, site
 ===5. Item Categories (add, edit, delete)===
 These 3 items need to be editable:
 * Unit Category, for example Health and well-being -> Hip Surgery. This is the type of Unit.
-* Task Skills (called job skills on doc). Can be displayed on user profile or for Tasks. For example if we are looking for a person with the skill of 'Screen replacement'. Or we can create a task with that same skill.
-* Areas of Interest: These are different from task skills such as 'Geography'
+* Task Skills (called job skills on doc). Can be displayed on user profile or for Tasks. A user can edit their own 'Tasks Skills' shown on their profile page. Or we can create a task with that same skill. Both items are from the same table. 
+* Areas of Interest: These are different from task skills such as 'Geography'. These are also shown on a user's profile and a user can edit that section on their profile to add/remove Areas of Interest which are shown on their profile.
 Location Database already exists so its ok.
 
-Users need to add/delete from the items. An example of the tree structure selection can be seen on Ebay. Screenshot:
+For example a user wants to add Geography to their Areas of interest and its not available, then they need an editing interface to update the database so the new item is available for all users in case they want to add it somewhere.
+
+So Users need to add/delete from the items. An example of the tree structure selection can be seen on Ebay. Screenshot:
 https://postimg.org/image/q8vslcs1v/ 
 To see the actual interface:
 http://www.ebay.com/   Click on Sell at top of page, then 'Browse Categories'.
