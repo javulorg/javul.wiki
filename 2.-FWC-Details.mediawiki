@@ -3,8 +3,16 @@ https://docs.google.com/document/d/18OmpmhZajR7Hwivq8P4g-iqO-8tO5AoaMR5YMlESb7M/
 
 As per Google doc, General requirements (1-8) apply to all tasks.
 
-===Steps for FWC===
+===Steps for Chat===
 * Install local copy of website on PC
 * Install chat software on local PC. Start integrating the chat software into the main website files.
 * Each unit should have its own chat room.
 * Fulfill requirements as per Google Doc (12, 13)
+
+===Steps for Forum===
+* Install forum software on local PC as standalone. Understand code structure and data flow.
+* Start Merging forum into local copy of main website. The goal is create a forum for one Unit, as per requirements.
+* Fulfill requirements as per Google Doc
+
+
+
