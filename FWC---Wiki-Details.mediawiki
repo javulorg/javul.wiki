@@ -1,5 +1,14 @@
 ===Goals===
 # Create Wiki for each Unit
 # Create Wiki functionality for Custom links (for each Unit)
-# Create Wiki functionality for existing objects (Objectives, Tasks, Issues)
+# Create Wiki functionality for existing objects (O/T/I: Objectives, Tasks, Issues)
 # Create User Wiki.
+
+===Strategy===
+* Become familiar with core Wiki functionality in general (anyone can edit; preserve edit history; restore revisions). Examine Wikipedia and do some test edits under your username.
+* Find existing Wiki code for Laravel or develop your own.
+* Install the wiki code on the Javul website on any path, just for practicing the code wiki functionality
+* Once the basic code structure is completed, integrate into a Unit. Each Unit needs its own wiki.
+* Extend Wiki functionality to existing objects (O/T/I)
+* Create custom links functionality for each other (one wiki page is dedicated to custom links)
+* Create User wiki and provide user to create public or private pages if they want (read/write access is only restricted to that user)
