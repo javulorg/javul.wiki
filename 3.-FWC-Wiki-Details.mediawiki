@@ -5,7 +5,9 @@
 # Create User Wiki.
 
 ===Strategy===
-* Become familiar with core Wiki functionality in general (anyone can edit; preserve edit history; restore revisions). Examine Wikipedia and do some test edits under your username.
+* Become familiar with core Wiki functionality in general: anyone can edit; preserve edit history; restore revisions; move page to new name, delete page.
+* Examine Wikipedia and do some test edits under your username.
+* Database fields for a wiki page could be: page_id, page_content, 
 * Find existing Wiki code for Laravel. For example: http://packalyst.com/packages/tag/wiki . Examine the wiki code to see how its working.
 * Install the wiki code on the Javul website on any path, just for practicing the code wiki functionality. Or implement your own wiki code
 * Once the basic code structure is completed, integrate into a Unit. Each Unit needs its own wiki.
