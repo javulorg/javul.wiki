@@ -3,11 +3,9 @@ Welcome to the javul wiki!
 --
 Javul server access details:
 
-URL : http://javul.org/phpmyadmin<br/>
-phpmyadmin username: root<br/>
-phpmyadmin password: (ask for access) <br/>
+Please ask for access to the following:
 
-SFTP:<br/>
-host: 66.228.40.128<br/>
-user: root<br/>
-password: (ask for access)<br/>
+PhpMyAdmin access
+SFTP for root
+SFTP for developer
+
