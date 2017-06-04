@@ -6,6 +6,8 @@ This page directions on how to setup the site first time on a new server. It als
 _Directions on how to setup the site for the first time._
 
 ## Working with the Existing Code
+To understand the overall working of the site, it will be helpful to first take a look  at this page: [Basic Site Functionality](https://github.com/javulorg/javul/wiki/Basic-Site-Functionality)
+
 Laravel Documentation: https://laravel.com/docs/5.2/
 
 You can check route.php file here you will find all the route and change accordingly.
