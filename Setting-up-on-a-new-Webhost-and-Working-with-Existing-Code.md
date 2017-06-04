@@ -1,9 +1,11 @@
-This page directions on how to setup the site first time on a new server.
+_Under construction_
+
+This page directions on how to setup the site first time on a new server. It also contains directions on how to work with the existing code.
 
 ## Setup
 _Directions on how to setup the site for the first time._
 
-## Editing the site (server-side)
+## Working with the Existing Code
 Laravel Documentation: https://laravel.com/docs/5.2/
 
 You can check route.php file here you will find all the route and change accordingly.
