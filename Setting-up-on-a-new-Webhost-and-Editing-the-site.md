@@ -1,6 +1,7 @@
 This page directions on how to setup the site first time on a new server.
 
 ## Setup
+_Directions on how to setup the site for the first time._
 
 ## Editing the site (server-side)
 Laravel Documentation: https://laravel.com/docs/5.2/
