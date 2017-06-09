@@ -1,0 +1,1 @@
+The site javul.org is currently under construction. Many of the links or functionalities dont work as expected. You're welcome to check the current list of [issues](https://github.com/javulorg/javul/issues) and report any new issues you find.
