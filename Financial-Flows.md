@@ -1,6 +1,6 @@
 Here's a simplified diagram of how the finances can work:
 
-![image](https://user-images.githubusercontent.com/19337355/27256579-988a13c4-5387-11e7-893b-e874e852f95d.png)
+![image](https://user-images.githubusercontent.com/19337355/27256620-cabc7e62-5388-11e7-96a9-06d03141a828.png)
 
 We can see:
 * A logged-in user or anonymous person can donate in different ways using Paypal or BitCoin. These flows are shown by Black arrows. Donation can be made to a specific Unit, Objective or User. It can also be made into the General Purpose fund.
