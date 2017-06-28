@@ -1,1 +1,28 @@
-1. Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
+Temporary holding place for Issues before they are moved to Issues list. Need to give priority in case its lower priority.
+
+1. SuperAdmin rights. Certain things can only be done by Superadmin (I think), like categories approval
+DB edit to set super admin user? (according to user ID)
+
+2. Account age on User profile. User profile shows account age as a date. We want the page text to say: Account created:" and then just list the date (no time). For example Jan 5, 2017. And then show. Account age: 6 hours. For long periods we want to break it down e.g. just now   (if less than 60 seconds)
+1 min 6 sec
+1 hour
+1 day 6 hours
+1 month 6 days
+1 year 5 months
+
+3. Login screen: In user login, change "enter email" to "Username / Email address"
+
+4. Labels for some Text fields: In web fields for user reg and login, show the Labels outside of the text boxes in small font with some vertical separation
+
+5. User registration. Username check (various issues)
+* When I try to register a username, I type 'Ed' and it says the username must be atleast 6 chars long. I would like to change this limit to 2 characters. 
+* Also this check only works when I submit the form. It should work "live" just like it does for "This username already exists in our system". 
+* When username contains the word "javul", we are shown an alert that says "this username already exists...". The first thing to notice is grammar so change the alert from "The username already exist in system." to: "This username already exists in the system."
+Next the alert is actually incorrect. The alert should actually be something like "this username is not allowed". The relevant place in code where this alert is generated: https://github.com/javulorg/javul/blob/master/resources/views/auth/register.blade.php#L164
+
+I would like to disable this rule (so we can allow Javul in the username). Same is true for any username containing the word "admin". This rule is OK but the alert that disallows the username should say "Usernames cannot contain the word 'admin'"
+* Now we need to check what happens if we actually try to register a username that already exists.
+
+6. "Remember me" login needs to be long, as long as possible. Cookie expire, maybe 30 days. Timer resets back to 0 on every visit (if possible). Or implement a standard way so user stays logged in
+
+7. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
