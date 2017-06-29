@@ -27,7 +27,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 7. Create system for Email confirmation. So wherever a username enters their email (either user registration or later in account settings), we want to send a confirmation email. Confirmation link expires in 72 hours. When email link is clicked, this sets a flag in the system for email confirmation. User can re-send confirmation email if not confirmed yet.
 
-8. Account Settings. Change tab name from "Settings" to "Alert Settings". Set email alerts to ON for default, for watched items and Inbox. Hide On-site alert Column (because it cannot be changed so we dont need to show it) and insert a note in that tab that says "On-site alerts will always be generated for the above activities".
+8. Account Settings. Change tab name from "Settings" to "Email Notification Settings". Set email alerts to ON for default, for watched items and Inbox. Hide On-site alert Column (because it cannot be changed so we dont need to show it) and insert a note in that tab that says "On-site alerts will always be generated for the above activities".
 
 9. Submits for both user registration and item edits are taking a long time (a few minutes). Possibly temporary, could be due to server load but need to check.
 
@@ -38,23 +38,6 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 12. Issue cannot be added to watch list. Add functionality for this like other watched items and test all watchlist related functions (add or remove from watchlist, check notification emails)
 
 13. Edit of existing issues leads to error (Column 'file_attachments' cannot be null). Remove this requirement as file attachments is optional.
-
-14. Notification should not be generated for this activity: User ABC creates an objective or Task and they get an email. Turn off this email.
-
-15. Do site-wide search for this email (aadhyatechnologies34 at gmail..) and replace it with "notifications@javul.org". I got two emails with the 'aad...' emails address for the above activities (Task Created, Objective Created)
-
-16. Are notifs emails generated twice for Objective and Task edits? .. Please check. We need only once.
-
-17. Notif emails need to get rid of Grey box at bottom with Twitter, etc. Also get rid of the big Orange bar at top. 
-
-18. Inside email "Manage Alert Setting" link goes to 404.  Also change text of this link to "Manage Alert Settings"
-
-19. Notif email is addressed wrongly. It says "hi [name of user who did the activity]", instead of "hi [User who has the item on the watch list]".
-
-20. Add note at bottom of all Notif emails: "You are receiving this alert because you [added an item to your watchlist]"
-[] = whatever action was done by the user to enable that alert. On the Wiki, please create a list of all possible notification emails so we can keep track of them.
-
-All the above applies to all notif emails (Objective, Task, check any others)
 
 ==Lower Priority (for later when all significant bugs are fixed)==
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
