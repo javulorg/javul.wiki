@@ -35,5 +35,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 11. Issues list. Need to show Issue Title first: http://javul.org/issues  Check other fields for the best order.
 
+12. Issue cannot be added to watch list. Add functionality for this like other watched items and test all watchlist related functions (add or remove from watchlist, check notification emails)
+
 ==Lower Priority (for later when all significant bugs are fixed)==
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
