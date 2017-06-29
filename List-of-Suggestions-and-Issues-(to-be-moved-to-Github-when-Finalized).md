@@ -27,5 +27,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 7. Create system for Email confirmation. So wherever a username enters their email (either user registration or later in account settings), we want to send a confirmation email. Confirmation link expires in 72 hours. When email link is clicked, this sets a flag in the system for email confirmation. User can re-send confirmation email if not confirmed yet.
 
+8. Account Settings. Change tab name from "Settings" to "Alert Settings". Set email alerts to ON for default, for watched items and Inbox. Hide On-site alert Column (because it cannot be changed so we dont need to show it) and insert a note in that tab that says "On-site alerts will always be generated for the above activities".
+
 ==Lower Priority (for later when all significant bugs are fixed)==
-7. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
+1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
