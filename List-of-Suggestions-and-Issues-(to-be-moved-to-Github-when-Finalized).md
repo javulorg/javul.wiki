@@ -37,5 +37,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 12. Issue cannot be added to watch list. Add functionality for this like other watched items and test all watchlist related functions (add or remove from watchlist, check notification emails)
 
+13. Edit of existing issues leads to error (Column 'file_attachments' cannot be null). Remove this requirement as file attachments is optional.
+
 ==Lower Priority (for later when all significant bugs are fixed)==
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
