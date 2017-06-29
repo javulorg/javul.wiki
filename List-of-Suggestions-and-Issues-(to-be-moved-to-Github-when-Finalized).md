@@ -29,5 +29,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 8. Account Settings. Change tab name from "Settings" to "Alert Settings". Set email alerts to ON for default, for watched items and Inbox. Hide On-site alert Column (because it cannot be changed so we dont need to show it) and insert a note in that tab that says "On-site alerts will always be generated for the above activities".
 
+9. Submits for both user registration and item edits are taking a long time (a few minutes). Possibly temporary, could be due to server load but need to check.
+
 ==Lower Priority (for later when all significant bugs are fixed)==
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
