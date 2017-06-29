@@ -31,5 +31,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 9. Submits for both user registration and item edits are taking a long time (a few minutes). Possibly temporary, could be due to server load but need to check.
 
+10. Task Creation Estimated time. In Task Creation, estimated time From and To should be blank by default.
+
 ==Lower Priority (for later when all significant bugs are fixed)==
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
