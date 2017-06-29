@@ -39,5 +39,22 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 13. Edit of existing issues leads to error (Column 'file_attachments' cannot be null). Remove this requirement as file attachments is optional.
 
+14. Notification should not be generated for this activity: User ABC creates an objective or Task and they get an email. Turn off this email.
+
+15. Do site-wide search for this email (aadhyatechnologies34 at gmail..) and replace it with "notifications@javul.org"
+
+16. Are notifs emails generated twice for Objective and Task edits? .. Please check. We need only once.
+
+17. Notif emails need to get rid of Grey box at bottom with Twitter, etc. Also get rid of the big Orange bar at top. 
+
+18. Inside email "Manage Alert Setting" link goes to 404.  Also change text of this link to "Manage Alert Settings"
+
+19. Notif email is addressed wrongly. It says "hi [name of user who did the activity]", instead of "hi [User who has the item on the watch list]".
+
+20. Add note at bottom of all Notif emails: "You are receiving this alert because you [added an item to your watchlist]"
+[] = whatever action was done by the user to enable that alert. On the Wiki, please create a list of all possible notification emails so we can keep track of them.
+
+All the above applies to all notif emails (Objective, Task, check any others)
+
 ==Lower Priority (for later when all significant bugs are fixed)==
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
