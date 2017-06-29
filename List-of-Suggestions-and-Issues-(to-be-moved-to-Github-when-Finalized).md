@@ -25,4 +25,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 6. "Remember me" login needs to be long, as long as possible. Cookie expire, maybe 30 days. Timer resets back to 0 on every visit (if possible). Or implement a standard way so user stays logged in
 
+7. Create system for Email confirmation. So wherever a username enters their email (either user registration or later in account settings), we want to send a confirmation email. Confirmation link expires in 72 hours. When email link is clicked, this sets a flag in the system for email confirmation. User can re-send confirmation email if not confirmed yet.
+
+==Lower Priority (for later when all significant bugs are fixed)==
 7. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
