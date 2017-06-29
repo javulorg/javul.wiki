@@ -1,4 +1,4 @@
-Temporary holding place for Issues before they are moved to Issues list. Issues in this list do not have to be resolved unless they are first moved to the Issues list.
+Temporary holding place for Issues before they are moved to Issues list. **Note**: Issues in this list do not have to be resolved unless they are first moved to the Issues list.
 
 1. SuperAdmin rights. Certain things can only be done by Superadmin (I think), like categories approval
 DB edit to set super admin user? (according to user ID)
