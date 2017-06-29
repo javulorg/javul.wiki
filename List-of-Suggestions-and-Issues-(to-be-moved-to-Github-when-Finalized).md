@@ -41,7 +41,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 14. Notification should not be generated for this activity: User ABC creates an objective or Task and they get an email. Turn off this email.
 
-15. Do site-wide search for this email (aadhyatechnologies34 at gmail..) and replace it with "notifications@javul.org". I got two emails for the above activities (Task Created, Objective Created)
+15. Do site-wide search for this email (aadhyatechnologies34 at gmail..) and replace it with "notifications@javul.org". I got two emails with the 'aad...' emails address for the above activities (Task Created, Objective Created)
 
 16. Are notifs emails generated twice for Objective and Task edits? .. Please check. We need only once.
 
