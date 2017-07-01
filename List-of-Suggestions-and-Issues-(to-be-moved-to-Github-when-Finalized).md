@@ -39,6 +39,7 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 13. Report a concern link at bottom of pages, not working.
 
+14. On pages that have two buttons (submit and Cancel), highlight the 'Submit' button with green background etc, (like in Github)
 
 ### Lower Priority 
 (for later when all significant bugs are fixed)
