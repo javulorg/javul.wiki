@@ -40,5 +40,9 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 13. Report a concern link at bottom of pages, not working.
 
 
-==Lower Priority (for later when all significant bugs are fixed)==
+### Lower Priority 
+(for later when all significant bugs are fixed)
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
+
+### Issues to Reopen later as needed
+https://github.com/javulorg/javul/issues/64 - Chat attachments (low priority)
