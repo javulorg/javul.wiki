@@ -47,3 +47,4 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 ### Issues to Reopen later as needed
 https://github.com/javulorg/javul/issues/64 - Chat attachments (low priority)
+https://github.com/javulorg/javul/issues/4 - Notifications
