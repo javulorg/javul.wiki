@@ -49,3 +49,4 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 https://github.com/javulorg/javul/issues/64 - Chat attachments (low priority)
 https://github.com/javulorg/javul/issues/4 - Notifications
 https://github.com/javulorg/javul/issues/2 - Better way of recording Log activity items
+https://github.com/javulorg/javul/issues/61 - Ability to delete Wiki pages
