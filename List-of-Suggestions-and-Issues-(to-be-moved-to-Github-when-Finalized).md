@@ -41,6 +41,8 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 14. On pages that have two buttons (submit and Cancel), highlight the 'Submit' button with green background etc, (like in Github)
 
+15. View of a Wiki page needs login (fix so non-logged users can view the page)
+
 ### Lower Priority 
 (for later when all significant bugs are fixed)
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
