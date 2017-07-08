@@ -47,6 +47,8 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 17. I saw some notifications in my list for Units I am not watching. Its possible they are being triggered by the name of the item which is not what we want. Maybe add a notice that tells people why a certain item appeared in their watch list. Need to investigate. Create a task named 'test'. Add it to watch list. Now create various items like Unit, task and objective that contain the same name. Check watchlist.
 
+18. Favicon logo icon on Mobile devices is the old version (checked on Android)
+
 ### Lower Priority 
 (for later when all significant bugs are fixed)
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
