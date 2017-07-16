@@ -53,6 +53,8 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 20. Edit history for a Unit seems to be showing the wrong usernames. Edit any Unit and check the history. Also check for other items.
 
+21. When adding a Unit, certain fields are required. If fields are required, this needs to be shown on the form (e.g. with an Asterisk). Test for other item creations too.
+
 ### Lower Priority 
 (for later when all significant bugs are fixed)
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
