@@ -55,6 +55,8 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 21. When adding a Unit, certain fields are required. If fields are required, this needs to be shown on the form (e.g. with an Asterisk). Test for other item creations too.
 
+22. Creation of Unit: Not working as needed. For example add a new Unit. Just enter the name. It will now ask for certain fields. Enter the category. Even though Category is selected, its still showing the "missing" indication. So when fields are entered, the missing indication should go away if the new entry is valid.
+
 ### Lower Priority 
 (for later when all significant bugs are fixed)
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
