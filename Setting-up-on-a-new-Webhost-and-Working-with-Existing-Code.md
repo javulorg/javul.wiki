@@ -6,6 +6,9 @@ This page directions on how to setup the site first time on a new server. It als
 _Directions on how to setup the site for the first time._
 See this link for some information: https://github.com/javulorg/javul/blob/master/readme.md
 
+### Further Setup
+...
+
 ## Working with the Existing Code
 To understand the overall working of the site, it will be helpful to first take a look  at this page: [Basic Site Functionality](https://github.com/javulorg/javul/wiki/Basic-Site-Functionality)
 
