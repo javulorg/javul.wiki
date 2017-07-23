@@ -8,7 +8,7 @@ See this link for some information: https://github.com/javulorg/javul/blob/maste
 
 ### Further Setup
 For Sendmail setup (to prevent email from being as spam), go to the Domain control panel add this record in the DNS settings:
-Record Type:    TXT      value:    v=spf1 a mx ip4:45.33.69.159 -all
+Record Type:    **TXT**      value:    **v=spf1 a mx ip4:45.33.69.159 -all**
 Update the IP address with that of the server.
 
 ...
