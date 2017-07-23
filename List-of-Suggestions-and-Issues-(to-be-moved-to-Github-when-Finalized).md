@@ -57,6 +57,13 @@ I would like to disable this rule (so we can allow Javul in the username). Same 
 
 22. Creation of Unit: Not working as needed. For example add a new Unit. Just enter the name. It will now ask for certain fields. Enter the category. Even though Category is selected, its still showing the "missing" indication. So when fields are entered, the missing indication should go away if the new entry is valid.
 
+23. User Wiki link for Recent changes is giving an error. e.g.: http://javul.org/users/ed_p/rWeZxyLpmx/wiki/recent_changes
+What should be seen is something like a Unit's wiki Recent changes.
+
+24. In a User Wiki, the link "+ New page" should only be visible to that user, not to other users or non-logged in users.
+
+
+
 ### Lower Priority 
 (for later when all significant bugs are fixed)
 1. (lower priority for later on) Implement Dark Theme for the site. The theme can be set in a logged-in user's account settings.
