@@ -1,4 +1,8 @@
-This page lists some basic functionalities of the site. Most of the content was written by the first web development team.
+This page lists some basic functionalities of the site. 
+
+Javul.org is basically a generic task-management system which allows people to create focus areas called 'Units'. Units can have their own objectives and tasks. The goal is to make it easy for people to collaborate.
+
+Most of the content below was written by the first web development team.
 
 ### Login and Create account
 User can access unit, objectives, tasks and issues after registering. User can create an account at
