@@ -4,13 +4,10 @@ Details of Steps 7-9 from the Issue page: https://github.com/javulorg/javul/issu
 
 Variables involved: 
 
-Global: funds_ available, funds_awarded
-
-User: funds_balance, funds_awarded
-
-Unit, Objective: funds_balance, funds_awarded
-
-Task: financial_reward
+* Global: funds_available, funds_awarded
+* User: funds_balance, funds_awarded
+* Unit, Objective: funds_balance, funds_awarded
+* Task: financial_reward
 
 A Unit has many objectives. An objective is completed when all of its tasks are completed.
 
