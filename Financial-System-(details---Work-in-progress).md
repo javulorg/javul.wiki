@@ -21,7 +21,8 @@ When this happens these three database fields get a +20: The Objectives 'funds_A
 
 Uptil now the money has remained in Javul's Paypal account. We're just internally assigning the owner of a specific amount of funds.
 
-5. "Withdraw" button inside a User's Account settings can allow them to transfer the amount they have in the 'funds_balance' from Javul's Paypal to their own Paypal account. They can enter the amount they want to transfer (0 to the maximum of Funds_available). Suppose they select 20 and transfer. So now $20 is sent to User's Paypal. Paypal fees for the transfer are paid by the User.
-Their funds_balance is now 0$. The user's funds_Awarded is +20.
+5. "Withdraw" button inside a User's Account settings can allow them to transfer the amount they have in the 'funds_balance' from Javul's Paypal to their own Paypal account. They can enter the amount they want to transfer (0 to the maximum of Funds_available). Suppose they select 20 and transfer. So now $20 is sent to User's Paypal. Paypal fees for the transfer are paid by the User. Their funds_balance is now 0$. The user's funds_Awarded is +20.
 
-Scenario 2: Someone donates $30 directly to an Objective. The money goes to Javul's paypal account. The Objectives 'Funds_available' and global 'funds_available' is updated as +30. A Task is created with $20 and is completed by the user. The rest of the process is the same as above. Even in this case when the User is  awarded the money, the Unit's 'funds_awarded" will be +20.
+**Scenario 2**
+
+Someone donates $30 directly to an Objective. The money goes to Javul's paypal account. The Objectives 'Funds_available' and global 'funds_available' is updated as +30. A Task is created with $20 and is completed by the user. The rest of the process is the same as for Scenario 1. Even in this case when the User is awarded the money, the Unit's 'funds_awarded" will be +20.
