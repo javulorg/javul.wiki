@@ -2,19 +2,20 @@ _This page is under development._
 
 Details of Steps 7-9 from the Issue page: https://github.com/javulorg/javul/issues/66
 
-Variables involved: 
+Variables involved:
 
 * Global: funds_available, funds_awarded
 * User: funds_balance, funds_awarded
 * Unit, Objective: funds_balance, funds_awarded
 * Task: financial_reward
 
-A Unit has many objectives. An objective is completed when all of its tasks are completed.
+A Unit has many objectives. An objective is completed when all of its tasks are completed. The idea is that funds in a Unit can be used for Objectives and Tasks within that Unit.
 
-Scenario 1: Someone donates $100 to Unit. They will actually donate e.g. 102 to cover for the fees but Javul receives the amount after fees are charged. This money $100 goes to Javul's main Paypal account.
-Every Unit has a 'funds_available' database field. Now the Unit's 'funds_available' are now +100. This means increase current amount of that DB field by 100. Internally there is a Global database field 'funds_available' that is now +100. This is displayed at the bottom of the website in the page footer (funds available). This means the total funds available on the website for all Units and Objectives.
+**Scenario 1: **
 
-The idea is that funds in a Unit can be used for Objectives and Tasks within that Unit. Each Objective has a 'funds_available' database field, just like the Unit has. Someone assigns $30 to an Objective in that Unit. This is how it happens. When we click on 'add funds' for any Objective and there are funds available in that Unit (>0), we can see two options. One is the regular "Donate via Paypal". The other is a 'Transfer from Unit' button. There is a place to enter the money which has to be less then the Unit's funds_available. The person presses the Transfer button with $30 entered. The Unit 'funds_available' is now 70. The Objective 'funds_available' are updated to be 30.
+1. Someone donates $100 to Unit. They will actually donate e.g. 102 to cover for the fees but Javul receives the amount after fees are charged. This money $100 goes to Javul's main Paypal account. Now the Unit's 'funds_available' are now +100. This means increase current amount of that DB field by 100. 
+2. There is a Global database field 'funds_available' that is now also +100. This is displayed at the bottom of the website in the page footer (funds available). This means the total funds available on the website for all Units and Objectives.
+3. Someone assigns $30 to an Objective in that Unit. This is how it happens. When we click on 'add funds' for any Objective and there are funds available in that Unit (>0), we can see two options. One is the regular "Donate via Paypal". The other is a 'Transfer from Unit' button. There is a place to enter the money which has to be less then the Unit's funds_available. The person presses the Transfer button with $30 entered. The Unit 'funds_available' is now 70. The Objective 'funds_available' are updated to be 30.
 
 Each Task has an 'financial_reward' database field. 
 User A creates a task with $20 as the Financial reward (for completing the task)
