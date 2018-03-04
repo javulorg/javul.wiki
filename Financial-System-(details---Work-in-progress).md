@@ -11,7 +11,7 @@ Variables involved:
 
 A Unit has many objectives. The idea is that funds in a Unit can be used for Objectives and Tasks within that Unit. An objective is completed when all of its tasks are completed. 
 
-**Scenario 1: **
+**Scenario 1**
 
 1. Someone donates $100 to Unit. They will actually donate e.g. 102 to cover for the fees but Javul receives the amount after fees are charged. This money $100 goes to Javul's main Paypal account. Now the Unit's 'funds_available' are now +100. This means increase current amount of that DB field by 100. 
 2. There is a Global database field 'funds_available' that is now also +100. This is displayed at the bottom of the website in the page footer (funds available). This means the total funds available on the website for all Units and Objectives.
