@@ -64,4 +64,4 @@ User can chat with users by clicking on CHAT link on unit information details pa
 User can see all wiki details by clicking on Wiki link on unit information page. User can create new page by clicking + New Page on header. User can view all recent changes of wiki pages by clicking on Recent Changes on header. User can see all pages of wiki by clicking on List all pages on header.
 
 ### Donations
-A logged-in or anonymous user can donate to Javul in different ways. Money can go to a user, a Unit, an Objective or a general purpose Javul account. Internally funds are routed in different directions.
+A logged-in or anonymous user can donate to Javul in different ways. Money can go to a user, a Unit, an Objective. IT can also go to a general purpose Javul account where funds can be internally routed in different ways.
