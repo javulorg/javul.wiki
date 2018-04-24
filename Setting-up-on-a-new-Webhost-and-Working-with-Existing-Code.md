@@ -3,6 +3,12 @@ _Under construction_
 This page directions on how to setup the site first time on a new server. It also contains directions on how to work with the existing code.
 
 ## Setup
+
+Server Setup (if its a Linode server):
+1. https://linode.com/docs/getting-started/
+2. https://linode.com/docs/getting-started/#setting-the-hostname
+3. https://linode.com/docs/web-servers/lamp/install-lamp-stack-on-ubuntu-16-04/
+
 _Directions on how to setup the site for the first time._
 See this link for some information: https://github.com/javulorg/javul/blob/master/readme.md
 
