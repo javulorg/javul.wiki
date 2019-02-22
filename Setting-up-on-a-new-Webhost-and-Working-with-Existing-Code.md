@@ -30,3 +30,11 @@ Laravel Documentation: https://laravel.com/docs/5.2/
 You can check route.php file here you will find all the route and change accordingly.
 
 You can find all function in files under controller folder. Like if you want to change any unit related change then you will find all function under UnitsController.php
+
+----
+
+* Install WampServer and run it
+* Download Javul code from Github and copy the 'javul-master' folder to the www folder within the Wampserver installation folder
+* Type in 'localhost' in the browser. Wamp home page will open up
+* Click on MyPHPAdmin, login with 'root' (no pw) and create a DB called 'javul'
+* Copy provided ENV file into javul-master root
