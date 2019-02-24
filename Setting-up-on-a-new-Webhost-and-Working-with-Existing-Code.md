@@ -38,3 +38,7 @@ You can find all function in files under controller folder. Like if you want to 
 * Type in 'localhost' in the browser. Wamp home page will open up
 * Click on MyPHPAdmin, login with 'root' (no pw) and create a DB called 'javul'
 * Copy provided ENV file into javul-master root
+
+* Install Composer from: https://getcomposer.org/download/
+* When it asks to select PHP.exe, run WampServer and confirm what PHP version is running. Specify the php.exe for that version. Restart your computer
+* Browse to the root directory for the javul-master folder within WampServer. Make sure that composer.json exists in that folder. Run a CMD line in that folder and type in this command: "composer install"
