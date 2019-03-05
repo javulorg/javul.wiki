@@ -42,3 +42,12 @@ You can find all function in files under controller folder. Like if you want to 
 * Install Composer from: https://getcomposer.org/download/
 * When it asks to select PHP.exe, run WampServer and confirm what PHP version is running. Specify the php.exe for that version. Restart your computer
 * Browse to the root directory for the javul-master folder within WampServer. Make sure that composer.json exists in that folder. Run a CMD line in that folder and type in this command: "composer install"
+
+Email Setup :-
+Add your smtp detail on your .env file
+MAIL_DRIVER=smtp
+MAIL_HOST=
+MAIL_PORT=
+MAIL_USERNAME=
+MAIL_PASSWORD=
+MAIL_ENCRYPTION=
