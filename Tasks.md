@@ -5,4 +5,4 @@
 5. 
 
 Issues:
-1. HTML code shows up in Diffs. Should we show that or use some kind of color highlight to represent white space such as P tags and such? Or maybe the diff should render the HTML code as it is so we dont see any P tags and we see the result of those tags. This will make it consistent with the Rich text editor. https://github.com/javulorg/javul/issues/118
+1. HTML code shows up in Diffs. Should we show that or use some kind of color highlight to represent white space such as P tags and such? Or maybe the diff should render the HTML code as it is so we dont see any P tags and we see the result of those tags. This will make it consistent with the Rich text editor. https://github.com/javulorg/javul/issues/118 - note that Diffs are shown for many edits such as those for Units, Tasks, Objectives, Issues etc.
