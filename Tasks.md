@@ -5,6 +5,7 @@
 5. Check Task management stages and the order they appear in when editing a task, or when searching for tasks. https://javul.org/tasks - should 'approval' be removed and go straight to 'open for bidding' ? Change 'in progress' called 'work in progress'. Need to change 'Completion Evaluation' to .... 'Completed - Awaiting Evaluation'
 6. Update page title for Skill search results - https://javul.org/job_skills/b1g8GW8exJ - (tasks page, and click on any specific skill) e.g. 'Tasks with skill 'ABC''
 7. When creating a Task, the times shown should be only shown for days (specifying Hours and minutes is not needed). For example Jan 5 can be set as the date of completion and the midnight of that day will be the time that the system checks.
+8. Save login indefinitely (currently it expires after a short time e.g. 1 hour).
 
 Minor
 1. How to deal with Dots in gmail addresses? A user can create multiple accounts using the same gmail. https://github.com/javulorg/javul/issues/125 -- Check other other websites deal with this and then implement the fix - 
