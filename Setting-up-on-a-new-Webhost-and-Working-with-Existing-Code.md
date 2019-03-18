@@ -35,13 +35,17 @@ You can find all function in files under controller folder. Like if you want to 
 
 * Install WampServer and run it
 * Download Javul code from Github and copy the 'javul-master' folder to the www folder within the Wampserver installation folder
+* Rename the newly created folder 'javul-master' to 'javul'
 * Type in 'localhost' in the browser. Wamp home page will open up
 * Click on MyPHPAdmin, login with 'root' (no pw) and create a DB called 'javul'
-* Copy provided ENV file into javul-master root
-
+* Copy provided ENV file into 'javul' root. In Windows, rename the provided file to '.env.' This will allow the linux type filename to be created.
 * Install Composer from: https://getcomposer.org/download/
 * When it asks to select PHP.exe, run WampServer and confirm what PHP version is running. Specify the php.exe for that version. Restart your computer
-* Browse to the root directory for the javul-master folder within WampServer. Make sure that composer.json exists in that folder. Run a CMD line in that folder and type in this command: "composer install"
+* Browse to the root directory for the 'javul' folder within WampServer. Make sure that composer.json exists in that folder. Run a CMD line in that folder and type in this command: "composer install"
+* Run command 'php artisan migrate'
+* Run command 'php artisan db:seed'
+* Using your browser, browse to localhost\javul. Website should load
+
 
 ### Email Setup :-
 Add your smtp detail on your .env file
