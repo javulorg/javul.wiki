@@ -40,7 +40,7 @@ You can find all function in files under controller folder. Like if you want to 
 * Click on MyPHPAdmin, login with 'root' (no pw) and create a DB called 'javul'
 * Copy provided ENV file into 'javul' root. In Windows, rename the provided file to '.env.' This will allow the linux type filename to be created.
 * Install Composer from: https://getcomposer.org/download/
-* When it asks to select PHP.exe, run WampServer and confirm what PHP version is running. Specify the php.exe for that version. Restart your computer
+* When it asks to select PHP.exe, run WampServer and confirm what PHP version is running. Specify the php.exe for that version. Restart your computer. To change your PHP version after WampServer has been installed, Left click on the WampServer when its running and you'll see the option to change the version.
 * Browse to the root directory for the 'javul' folder within WampServer. Make sure that composer.json exists in that folder. Run a CMD line in that folder and type in this command: "composer install"
 * Run command 'php artisan migrate'
 * Run command 'php artisan db:seed'
