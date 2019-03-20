@@ -44,6 +44,7 @@ You can find all function in files under controller folder. Like if you want to 
 * Browse to the root directory for the 'javul' folder within WampServer. Make sure that composer.json exists in that folder. Run a CMD line in that folder and type in this command: "composer install"
 * Run command 'php artisan migrate'
 * Run command 'php artisan db:seed'
+* Copy provided HTACCESS file into the root folder. The name of this file should be '.htaccess'
 * Using your browser, browse to localhost\javul. Website should load
 
 
