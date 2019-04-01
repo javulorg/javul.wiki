@@ -10,6 +10,7 @@ Also import from here: https://github.com/javulorg/javul/wiki/List-of-Suggestion
 8. Save login indefinitely (currently it expires after a short time e.g. 1 hour).
 9. Editing user wiki pages: Add option to allow/disallow editing of user wiki pages by other users - https://github.com/javulorg/javul/issues/86 (see second comment)
 10. https://www.javul.org/site_admin (login with Admin rights). First, the 'Site Admin' link needs to appear for anyone who has Admin rights. Link can be at the bottom of the site. Also need to think about how to handle this interface, while allowing multiple people to work on improving it. Or leave editing rights with one person but we can then have people give suggestions on a forum (might be enough for this). Need a way to import the tree structure, possibly from an XML file or other tree structure. Search for a commonly used Tree structure creation tool.
+11. Add Search functionality to Skills and Areas of Interest - Some details here:  https://github.com/javulorg/javul/issues/101#issuecomment-475925502
 
 Minor
 1. How to deal with Dots in gmail addresses? A user can create multiple accounts using the same gmail. https://github.com/javulorg/javul/issues/125 -- Check other other websites deal with this and then implement the fix - 
