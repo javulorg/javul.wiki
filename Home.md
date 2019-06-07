@@ -4,8 +4,6 @@ Relevant pages on the main wiki:
 * https://javul.org/wiki/Software_Development_Tasks (list of possible issues that need to be evaluated and then imported to Github Issues: https://github.com/javulorg/javul/issues)
 * https://javul.org/wiki/Financial_Functions (contains some information for developers on that topic)
 
---
-
 ## Software design Guidelines
 * Re-use code, make it modular and use functions instead of using duplicate code
 * Think of the screen as real estate. Make it useful and convenient for the user. What would they want to see? Along those lines, it is ok to have functionality in multiple places. For example its ok to have three different links for updating the user's profile. Note that this aspect is different from the code-reuse issue
