@@ -65,3 +65,8 @@ User can see all wiki details by clicking on Wiki link on unit information page.
 
 ### Donations
 A logged-in or anonymous user can donate to Javul in different ways. Money can go to a user, a Unit, an Objective. IT can also go to a general purpose Javul account where funds can be internally routed in different ways.
+
+## Laravel
+You can learn laravel using below link: https://laravel.com/docs/5.2/
+You can check route.php file here you will find all the route and change accordingly.
+You can find all function in files under controller folder. Like if you want to change any Unit-related change then you will find all function under UnitsController.php
