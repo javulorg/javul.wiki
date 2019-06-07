@@ -1,4 +1,4 @@
-This page lists some basic functionalities of the site. 
+This page is intended to be a general summary of the site's functionality for developers.
 
 Javul.org is basically a generic task-management system which allows people to create focus areas called 'Units'. Units can have their own objectives and tasks. The goal is to make it easy for people to collaborate and work together on achieving common goals in their areas of interest.
 
