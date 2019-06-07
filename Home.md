@@ -1,4 +1,8 @@
-Welcome to the javul wiki!
+This is the javul wiki for Github. It only contains a few pages related to getting the server up and running. The main Javul wiki is here: https://javul.org/wiki/
+
+Relevant pages on the main wiki:
+* https://javul.org/wiki/Software_Development_Tasks (list of possible issues that need to be evaluated and then imported to Github Issues: https://github.com/javulorg/javul/issues)
+* https://javul.org/wiki/Financial_Functions (contains some information for developers on that topic)
 
 --
 
