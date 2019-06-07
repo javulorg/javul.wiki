@@ -29,7 +29,7 @@ Laravel Documentation: https://laravel.com/docs/5.2/
 
 You can check route.php file here you will find all the route and change accordingly.
 
-You can find all function in files under controller folder. Like if you want to change any unit related change then you will find all function under UnitsController.php
+You can find all functions in files under the controller folder. For example if you want to change any unit related functionality, you will find all related functions under UnitsController.php
 
 ----
 
