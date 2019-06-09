@@ -4,3 +4,4 @@ The site javul.org is currently under construction. Many of the links or functio
 Back to: www.javul.org
 ___
 
+(this page can be deleted after we change the link to go to the same page on the main document wiki)
