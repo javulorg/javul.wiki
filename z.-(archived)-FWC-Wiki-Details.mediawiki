@@ -1,3 +1,5 @@
+This is an old page that was used to keep track of the project when the Wiki, forum and chat was being developed. It doesnt have all the information that was needed to develop to this part of the project.
+
 ===Goals===
 # Create Wiki for each Unit
 # Create Wiki functionality for Custom links (for each Unit)
