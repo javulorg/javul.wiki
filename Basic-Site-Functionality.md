@@ -4,7 +4,7 @@ Javul.org is basically a generic task-management system which allows people to c
 
 Most of the content below was written by the first web development team. More detailed documentation about the site will be available later.
 
-Link for Main [https://docs.google.com/document/d/1ehebPoKjbip1DiGWmIuDSKKlZD4bYaRaUgEVEzE1_qc/edit# job description] that was used to do the initial development.
+Link for the Main [job description](https://docs.google.com/document/d/1ehebPoKjbip1DiGWmIuDSKKlZD4bYaRaUgEVEzE1_qc/edit#) that was used to do the initial development.
 
 ### Login and Create account
 User can access unit, objectives, tasks and issues after registering. User can create an account at
