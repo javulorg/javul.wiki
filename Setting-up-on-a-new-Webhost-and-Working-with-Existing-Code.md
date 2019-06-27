@@ -32,7 +32,7 @@ You can check route.php file here you will find all the route and change accordi
 You can find all functions in files under the controller folder. For example if you want to change any unit related functionality, you will find all related functions under UnitsController.php
 
 ----
-
+### Setting up on a Local PC
 * Install WampServer and run it
 * Download Javul code from Github and copy the 'javul-master' folder to the www folder within the Wampserver installation folder
 * Rename the newly created folder 'javul-master' to 'javul'
